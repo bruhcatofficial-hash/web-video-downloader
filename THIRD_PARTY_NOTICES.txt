@@ -1,0 +1,18 @@
+Third-party notices
+===================
+
+1. FFmpeg (ffmpeg.exe)
+   - Bundled separately for convenience (not linked into the Rust binaries).
+   - Source: https://www.gyan.dev/ffmpeg/builds/ (essentials build)
+   - Project: https://ffmpeg.org/
+   - License: GPL/LGPL (see the FFmpeg project and the build's documentation).
+   - You may replace it with your own ffmpeg.exe or remove it and use
+     --ffmpeg / PATH / --download-ffmpeg.
+
+2. Rust crates
+   - This tool uses open-source crates (ratatui, crossterm, reqwest, tokio,
+     aes, cbc, clap, serde, zip, etc.) under their respective MIT/Apache-2.0
+     licenses. See Cargo.lock and the crates' repositories for details.
+
+3. This project's own code
+   - MIT License (see LICENSE).

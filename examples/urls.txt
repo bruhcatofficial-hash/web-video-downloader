@@ -1,0 +1,5 @@
+# One URL per line. Lines starting with # are ignored.
+#
+# Examples:
+# https://video.example.com/watch?v=abc123
+# https://cdn.example.com/replay/master.m3u8

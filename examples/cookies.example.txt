@@ -1,0 +1,3 @@
+# Netscape HTTP Cookie File
+# Replace the line below with your exported cookies (columns are TAB-separated), for example:
+# .example.com	TRUE	/	FALSE	0	ko_token	YOUR_TOKEN_HERE
